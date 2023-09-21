@@ -15,5 +15,13 @@ Throughout this lab, I had little to no difficulties, until I had to add my user
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334707664822303/image.png)  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334914200735794/image.png)
 
-* After finishing the configuration settings, I then moved onto wks01.  
-![](https://cdn.discordapp.com/attachments/251099589677940737/1154335651089625129/image.png)
+* After finishing the configuration settings, I then moved on to wks01.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154335651089625129/image.png)  
+
+* I changed the computer's name to my own  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154336176728178719/image.png)
+
+* Here is where I had issues and it halted the progress of the lab. I was unable to assign myself to the administrator group. It would say that the group did not exist. I troubleshooted fully online and could not find out why it was saying this.  
+I then came back to the lab a while after and fully redid it, the only change I made was to the username. I went from it being ian.sullivan to ian.sullivan**01**, which may have been the issue because my teacher assigned the admin group only to ian.sullivan01.  
+Nonetheless, I was able to successfully add my user to the admin group after redoing the whole lab.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154336390096617483/image.png)
