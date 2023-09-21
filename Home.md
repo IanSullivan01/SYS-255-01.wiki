@@ -1,5 +1,6 @@
 # Lab 01 | Environment Setup
-**This is my first week in SYS-255!**
+**This is my first week in SYS-255!**  
+Throughout this lab, I had little to no difficulties, until I had to add my user to the administrator group as I will talk about later in this wiki.  
 
 * First I connected to the Champlain Networks through VMWare Horizons and once there, I logged into viewportal and found my VMs I will use this semester.  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154331760918806548/image.png)
@@ -14,4 +15,4 @@
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334707664822303/image.png)  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334914200735794/image.png)
 
-* 
+* After finishing the configuration settings, I 
