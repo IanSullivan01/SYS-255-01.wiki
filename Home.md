@@ -9,3 +9,9 @@
 
 * Then I powered on fw01 and began changing the settings around for the networks. It was simple enough for me.  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334204700663838/image.png)
+
+* I checked that both MAC addresses for WAN and LAN were correct and matched up. They did.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154334707664822303/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154334914200735794/image.png)
+
+* 
