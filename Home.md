@@ -12,9 +12,7 @@ Throughout this lab, I had little to no difficulties, until I had to add my user
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334204700663838/image.png)
 
 * I checked that both MAC addresses for WAN and LAN were correct and matched up. They did.  
-![](https://cdn.discordapp.com/attachments/2
-![Screenshot 2023-09-21 043552](https://github.com/IanSullivan01/SYS-255-01/assets/97916039/8248ea6a-dda3-4c2a-b467-87bbe053560a)
-51099589677940737/1154334707664822303/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154334707664822303/image.png)  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154334914200735794/image.png)
 
 * After finishing the configuration settings, I then moved onto wks01.  
