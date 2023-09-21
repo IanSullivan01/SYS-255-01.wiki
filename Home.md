@@ -5,5 +5,6 @@
 
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154331760918806548/image.png)
 
-* Next I setup the network wires for fw01, making sure I had WAN and LAN correct.
+* Next I setup the network wires for fw01, making sure I had WAN and LAN correct.  
+
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154332942206775348/image.png)
