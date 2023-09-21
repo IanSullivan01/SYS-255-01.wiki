@@ -1,5 +1,5 @@
 # Lab 01 | Environment Setup
-###  This is my first week in SYS-255!
+**This is my first week in SYS-255!**
 
 * First I connected to the Champlain Networks through VMWare Horizons and once there, I logged into viewportal and found my VMs I will use this semester.  
 
