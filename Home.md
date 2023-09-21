@@ -25,3 +25,16 @@ Throughout this lab, I had little to no difficulties, until I had to add my user
 I then came back to the lab a while after and fully redid it, the only change I made was to the username. I went from it being ian.sullivan-loc to ian.sullivan**01**-loc, which may have been the issue because my teacher assigned the admin group only to ian.sullivan01.  
 Nonetheless, I was able to successfully add my user to the admin group after redoing the whole lab.  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1154336390096617483/image.png)
+
+* The rest of the lab was smooth sailing. Here's where I tested that the name changes worked.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154337701013770250/image.png)
+
+* I then changed the properties for Internet Protocol Version 4 to the correct ones. While doing so, I had to learn where to find these properties. I ended up learning that they could be located in the ethernet config settings in the control panel.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154338072121573436/image.png)
+
+* I was able to access and log into Pfsense and go through the setup wizard to configure it all correctly.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154338342104727615/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1154338452305879070/image.png)
+
+* After doing all that, I finished the testing that everything was set up through the deliverables.  
+Overall, this was an easy lab with an unfortunate error that was only solved by going through the whole lab from start to finish again. I did learn a lot and was glad that I could finally setup my environment. Excited about what I'll be doing with it.
