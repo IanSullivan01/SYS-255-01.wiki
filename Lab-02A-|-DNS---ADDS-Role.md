@@ -36,3 +36,15 @@ Overall, this lab was really long and I had some small issues here and there wit
 * Added wks01 to the DNS by changing 10.0.5.2 to 10.0.5.5 and proved it worked.
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155457545012518912/image.png)
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155458535824556092/image.png)
+
+* The last changes I did to create the domain is to change the name and make wks a member of the ian domain.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155459035286491136/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155459313381408828/image.png)
+
+* These are the tests done to show that wks has been added to the ian domain successfully.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155475142818938930/image.png)
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155475182262177803/image.png)
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155475223542497290/image.png)
+
+
+Overall, this lab was pretty long. But everything that was done in it was needed for further learning. I definitely learned a lot about DNS, being able to make my own domain myself today was huge for my learning process. Seeing the "Welcome to the ian domain." Felt really good as a finish line haha.
