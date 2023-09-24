@@ -1,4 +1,4 @@
-# Lab 01 | Environment Setup
+# Environment Setup
 **This is my first week in SYS-255!**  
 Throughout this lab, I had little to no difficulties, until I had to add my user to the administrator group as I will talk about later in this wiki.  
 
