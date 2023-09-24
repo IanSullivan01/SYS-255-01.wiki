@@ -1,5 +1,6 @@
 # DNS + ADDS Role  
 **Learning about DNS**  
+Overall, this lab was really long and I had some small issues here and there with some troubleshooting, but in the end, I got there and everything worked flawlessly. This made me feel really good to complete :D 
 
 * First I went to the ad01 viewportal configuration settings and changed the network adapter to my LAN adapter I configured in the first lab.  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155419784654106635/image.png)  
@@ -16,3 +17,14 @@
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155429660272906240/image.png)  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155431688780910723/image.png)
 
+* Next I added a new forest root domain name, being ian.local, and completed another installation.  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155439600353955860/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155440247283396679/image.png)  
+
+* I then went to the DNS manager and created a new host, making it the fw01 server. With a reverse lookup zone of 10.0.5.0  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155443301038702643/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155443925557985300/image.png)  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155444171339989053/image.png)
+
+* Then I added a reverse lookup zone ptr record of fw01 and ad01  
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155448202305208390/image.png)
