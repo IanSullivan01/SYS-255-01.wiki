@@ -37,7 +37,7 @@ Overall, this lab was really long and I had some small issues here and there wit
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155457545012518912/image.png)
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155458535824556092/image.png)
 
-* The last changes I did to create the domain is to change the name and make wks a member of the ian domain.
+* The last changes I did to create the domain is to change the name and make wks a member of the ian domain.  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155459035286491136/image.png)  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155459313381408828/image.png)
 
