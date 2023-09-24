@@ -28,3 +28,11 @@ Overall, this lab was really long and I had some small issues here and there wit
 
 * Then I added a reverse lookup zone ptr record of fw01 and ad01  
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1155448202305208390/image.png)
+
+* I created a new admin and normal user for the ian domain.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155456012103467099/image.png)
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155456780944556103/image.png)
+
+* Added wks01 to the DNS by changing 10.0.5.2 to 10.0.5.5 and proved it worked.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155457545012518912/image.png)
+![](https://cdn.discordapp.com/attachments/251099589677940737/1155458535824556092/image.png)
